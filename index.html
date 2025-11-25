@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Real Estate Analysis Chatbot</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <style>
+      
+      body {
+        margin: 0;
+        font-family: "Poppins", sans-serif;
+        background: linear-gradient(135deg, #0693c1, #cdea39, #d43f3f);
+        background-size: 400% 800%;
+        animation: gradientBG 6s ease infinite;
+        text-align: center;
+      }
+
+      @keyframes gradientBG {
+        0% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+        100% { background-position: 0% 50%; }
+      }
+
+      
+      .sample-query-box {
+        background: rgba(136, 116, 116, 0.25);
+        padding: 15px 25px;
+        border-radius: 10px;
+        max-width: 520px;
+        margin: 15px auto 40px auto;
+        backdrop-filter: blur(6px);
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        animation: fadeInUp 0.6s ease-out;
+        font-size: 15px;
+        border-color: #000000;
+      }
+
+      .sample-query-box h5 {
+        font-weight: 600;
+        margin-bottom: 10px;
+        color: #1e1e1e;
+        font-size: 1.2rem;
+      }
+
+      .sample-query-box p {
+        background: white;
+        padding: 8px 12px;
+        margin: 6px 0;
+        border-radius: 8px;
+        transition: all 0.3s ease;
+        font-size: 0.95rem;
+        text-align: left;
+      }
+
+      .sample-query-box p:hover {
+        background: #0061a8;
+        color: white;
+        transform: translateX(5px);
+      }
+
+      @keyframes fadeInUp {
+        from { opacity: 0; transform: translateY(10px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      
+
+    </style>
+  </head>
+
+  <body>
+    
+    <div id="root"></div>
+
+   
+    <div class="sample-query-box">
+      <h5>📝Try with Sample Queries</h5>
+      <p>Type <b>"Wakad" "Aundh" "Akurdi" </b></p>
+      <p>“Compare <b>Ambegaon Budruk</b> and <b>Aundh</b> demand trends”</p>
+      <p>“Show price growth for <b>Akurdi</b> over the last 3 years”</p>
+    </div>
+
+   
+
+  
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
